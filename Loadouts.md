@@ -11,6 +11,7 @@ alternatively, operate on a LoadoutItem:
 `loadoutItem.setNoted(true);`
 
 _InventoryLoadout_
+
 An InventoryLoadout represents a list of LoadoutItems. It is instantiated via:
 `InventoryLoadout(LoadoutItem... items)`
 And can add items to an InventoryLoadout after instantiation:
@@ -22,12 +23,14 @@ To execute a fulfillment of an InventoryLoadout, call the void method:
 The fulfillment takes 90s to open a bank, then another 90s to deposit any extra items and withdraw any found items in bank in the appropriate quantity and noted form, and returns when nothing more to withdraw.
 
 _EquipmentItem_
+
 An EquipmentItem represents an item to be equipped. It is referenced in the StandardMeleeArmour class to create the basic bronze-dragon armour sets, and is instantiated via:
 `EquipmentItem(String equipmentName, EquipmentSlot equipmentSlot, int attLvl, int strLvl, int defLvl, Condition otherCondition)` 
 where the additional requirements parameters are used to determine whether the items can be worn. If there are no requirements, it can additionally be instantiated via:
 `EquipmentItem(String equipmentName, EquipmentSlot equipmentSlot)`
 
 _EquipmentLoadout_
+
 An EquipmentLoadout represents a list of items to be equipped.
 To check if an EquipmentLoadout is optionally fulfilled, meaning that any items could be missing and still considered fulfilled, but any extra items would be deposited, call the boolean method:
 `equipmentLoadout.isFulfilled()`
@@ -39,7 +42,9 @@ The equipment fulfillment has 3 main steps:
 3) Upon succesfully fulfilling the EquipmentLoadout as an InventoryLoadout, proceed to equip any items that can be equipped from the EquipmentLoadout
 
 _Loadout_
+
 A Loadout represents a simple combination of EquipmentLoadout and InventoryLoadout, which can both be null. The fulfill() and fulfilled() methods of a Loadout evaluate the respective methods of EquimentLoadout first, then InventoryLoadout. 
+
 
 Example usage (Vampyre Slayer):
 ```
