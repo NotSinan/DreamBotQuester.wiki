@@ -42,7 +42,9 @@ A Loadout represents a simple combination of EquipmentLoadout and InventoryLoado
 
 Example usage (Vampyre Slayer):
 `EquipmentLoadout bestLoadout = StandardMeleeLoadouts.getBestOwnedMeleeGear();`
+
 `InventoryLoadout vampyreFightInventory = new InventoryLoadout();`
+
 `vampyreFightInventory.addItem(new LoadoutItem("Garlic", 1));`
 `vampyreFightInventory.addItem(new LoadoutItem("Stake", 1));`
 `vampyreFightInventory.addItem(new LoadoutItem("Hammer", 1));`
