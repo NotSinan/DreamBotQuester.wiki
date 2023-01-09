@@ -54,6 +54,6 @@ Example usage (Vampyre Slayer):
         if (!bestVampyreSetup.fulfilled()) {
             bestVampyreSetup.fulfill();
             return Timing.loopReturn();
-        }```
+        }
 
 
