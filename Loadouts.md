@@ -1,6 +1,7 @@
 This page is directed towards developers / scripters who are interested in collaborating on this project. Our Loadouts classes extend the standard DreamBot API and are designed to make it easier while defining and fulfilling loadouts in a script.
 
 _LoadoutItem_
+
 A LoadoutItem represents an item that should be placed in the Inventory. It is instantiated via:
 `new LoadoutItem("Item name", 2)` 
 where "Item name" is the item name, and 2 is the quantity that should be placed in the inventory. 
