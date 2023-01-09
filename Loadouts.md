@@ -48,9 +48,7 @@ vampyreFightInventory.addItem(new LoadoutItem("Garlic", 1));
 vampyreFightInventory.addItem(new LoadoutItem("Stake", 1));
 vampyreFightInventory.addItem(new LoadoutItem("Hammer", 1));
 Food food = Food.getBestOwnedFood();
-if (food != null) {
-    vampyreFightInventory.addItem(new LoadoutItem(food.foodName(), foodQty));
-}
+if (food != null) { vampyreFightInventory.addItem(new LoadoutItem(food.foodName(), foodQty)); }
 Loadout bestVampyreSetup = new Loadout(bestLoadout, vampyreFightInventory);
 if (!bestVampyreSetup.fulfilled()) {
     bestVampyreSetup.fulfill();
