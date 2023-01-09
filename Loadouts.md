@@ -41,22 +41,19 @@ _Loadout_
 A Loadout represents a simple combination of EquipmentLoadout and InventoryLoadout, which can both be null. The fulfill() and fulfilled() methods of a Loadout evaluate the respective methods of EquimentLoadout first, then InventoryLoadout. 
 
 Example usage (Vampyre Slayer):
-`EquipmentLoadout bestLoadout = StandardMeleeLoadouts.getBestOwnedMeleeGear();`
-
-```InventoryLoadout vampyreFightInventory = new InventoryLoadout();
-
-vampyreFightInventory.addItem(new LoadoutItem("Garlic", 1));```
-`vampyreFightInventory.addItem(new LoadoutItem("Stake", 1));`
-`vampyreFightInventory.addItem(new LoadoutItem("Hammer", 1));`
-`Food food = Food.getBestOwnedFood();`
-`if (food != null) { `
-`    vampyreFightInventory.addItem(new LoadoutItem(food.foodName(), foodQty)); `
-`}`
-`Loadout bestVampyreSetup = new Loadout(bestLoadout, vampyreFightInventory);`
-`if (!bestVampyreSetup.fulfilled()) {`
-`    bestVampyreSetup.fulfill();`
-`    return Timing.loopReturn();`
-`}`
-
+```EquipmentLoadout bestLoadout = StandardMeleeLoadouts.getBestOwnedMeleeGear();
+        InventoryLoadout vampyreFightInventory = new InventoryLoadout();
+        vampyreFightInventory.addItem(new LoadoutItem("Garlic", 1));
+        vampyreFightInventory.addItem(new LoadoutItem("Stake", 1));
+        vampyreFightInventory.addItem(new LoadoutItem("Hammer", 1));
+        Food food = Food.getBestOwnedFood();
+        if (food != null) {
+            vampyreFightInventory.addItem(new LoadoutItem(food.foodName(), foodQty));
+        }
+        Loadout bestVampyreSetup = new Loadout(bestLoadout, vampyreFightInventory);
+        if (!bestVampyreSetup.fulfilled()) {
+            bestVampyreSetup.fulfill();
+            return Timing.loopReturn();
+        }```
 
 
