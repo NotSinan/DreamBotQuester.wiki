@@ -41,7 +41,8 @@ _Loadout_
 A Loadout represents a simple combination of EquipmentLoadout and InventoryLoadout, which can both be null. The fulfill() and fulfilled() methods of a Loadout evaluate the respective methods of EquimentLoadout first, then InventoryLoadout. 
 
 Example usage (Vampyre Slayer):
-```EquipmentLoadout bestLoadout = StandardMeleeLoadouts.getBestOwnedMeleeGear();
+```
+EquipmentLoadout bestLoadout = StandardMeleeLoadouts.getBestOwnedMeleeGear();
         InventoryLoadout vampyreFightInventory = new InventoryLoadout();
         vampyreFightInventory.addItem(new LoadoutItem("Garlic", 1));
         vampyreFightInventory.addItem(new LoadoutItem("Stake", 1));
